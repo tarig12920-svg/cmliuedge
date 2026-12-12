@@ -2,3 +2,6 @@ name = "cmliuedge"
 main = "_worker.js"
 compatibility_date = "2024-07-11"
 compatibility_flags = ["nodejs_compat"]
+
+[vars]
+UUID = "d342d11e-d424-4583-b36e-524ab1f0afa4"
