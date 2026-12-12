@@ -1,0 +1,4 @@
+name = "cmliuedge"
+main = "_worker.js"
+compatibility_date = "2024-07-11"
+compatibility_flags = ["nodejs_compat"]
